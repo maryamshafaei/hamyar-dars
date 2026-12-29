@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hamyar-dars-u3mw.onrender.com/sitemap.xml
